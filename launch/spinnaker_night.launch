@@ -1,0 +1,12 @@
+<launch>
+  <node pkg="spinnaker_night" name="spinnaker_night_node" type="spinnaker_night_node.py" output="screen">
+    <!-- Optional parameters -->
+    <param name="exp_param" value="0.1"/>
+    <param name="gain_param" value="20"/>
+    <param name="gamma_param" value="0.8"/>
+    <param name="learning_rate_param" value="1"/>
+    <param name="brightness_param" value="0.0"/>
+  </node>
+</launch>
+
+
